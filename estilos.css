@@ -1,0 +1,9 @@
+.vermelho{
+    border:3px solid #a52a2a;
+}
+#azul{
+    border:3px solid rgb(10, 176, 231);
+}
+table {
+    margin:5px
+}
